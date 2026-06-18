@@ -161,28 +161,3 @@ The scripts require commonly used bioinformatics tools and R packages.
 * Rgraphviz
 * GOSemSim
 * GO.db
-
-## Usage
-
-Modify the input file paths and parameters at the beginning of each script before running.
-
-Example shell script:
-
-```bash
-bash 01_genome_assembly/01_hifi_hic_assembly.sh
-```
-
-Example R script:
-
-```bash
-Rscript 05_ACR_ATAC_analysis/ACR_annotation_plot_upload.R
-```
-
-## Notes
-
-1. Raw sequencing data and large intermediate files are not included in this repository.
-2. Local absolute paths were removed or should be replaced before running the scripts.
-3. Scripts are grouped by analysis module for clarity and reproducibility.
-4. Output figures and large result tables are not included.
-5. Some R scripts use `.r` as the file extension and others use `.R`; both can be executed with `Rscript`.
-
