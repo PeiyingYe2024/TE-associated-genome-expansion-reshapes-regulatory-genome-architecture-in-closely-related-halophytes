@@ -4,9 +4,6 @@ This repository contains scripts used for genome assembly, genome annotation, tr
 
 The scripts are organized according to the main analysis order of the study:
 
-```text
-Genome assembly → Genome annotation / TE analysis → Phylogeny / synteny / duplication → A/B compartment → ACR / ATAC analysis → GO enrichment
-```
 
 ## Repository structure
 
